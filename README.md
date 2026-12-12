@@ -1,19 +1,19 @@
 # cfetch
 
-A lightweight and ultra-fast, bare-bones system info fetch tool made with **C** for Linux that executes in sub-10ms. 
+A lightweight and ultra-fast, bare-bones system info fetch tool made with **C** for Linux that executes in practically 0s. 
 
 ![Preview](assets/demo.png)
 
 ## Installation
 
-### Option 1: Direct Binary Download (Any x86_64 Linux)
+### Option 1: Direct binary download (any x86_64 Linux)
 
 ```bash
 sudo curl -fsSL https://github.com/strob3/cfetch/releases/latest/download/cfetch-linux-x86_64 -o /usr/local/bin/cfetch && sudo chmod +x /usr/local/bin/cfetch
 ```
-> This command will fetch the latest release from [GitHub Releases](https://github.com/strob3/cfetch/releases/latest), install it to /usr/local/bin/cfetch and make it executable.
+> This command will fetch the latest release from [Releases](https://github.com/strob3/cfetch/releases/latest), install it to /usr/local/bin/cfetch and make it executable.
 
-### Option 2: Build from Source
+### Option 2: Build from source
 
 Requires GCC 15+, GNU Make, and SQLite dev headers.
 
@@ -24,7 +24,7 @@ sudo dnf install gcc make sqlite-devel
 # Ubuntu / Debian
 sudo apt install gcc-15 make libsqlite3-dev
 
-# Arch Linux
+# Arch 
 sudo pacman -S gcc make sqlite
 ```
 
@@ -39,7 +39,7 @@ sudo make install
 
 ## Config
 
-Create `~/.config/cfetch/config` and use the config below for customization:
+Create `~/.config/cfetch/config` and use the config template below to declare which modules to include/omit:
 
 ```ini
 # available:
@@ -52,11 +52,11 @@ modules = title, separator, os, os_age, kernel, packages, uptime, shell, termina
 accent_color = 36
 ```
 
-### Customizing the Logo
+### Changing the logo
 
 Edit `logo.txt` in the repository root with your own ascii or unicode block art and rebuild with `make` to embed it into the binary.
 
 ## License
 
-[MIT](MIT)
+[MIT](LICENSE)
 
